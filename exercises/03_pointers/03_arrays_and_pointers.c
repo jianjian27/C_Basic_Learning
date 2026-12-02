@@ -16,7 +16,7 @@ int main(void)
                samples[i], (unsigned int)i, *(p + i));
     }
 
-    p[1] = 250;
+    p[1] = 250; // C 的 [] 下标运算也可以用于指针：等价于 *(p + 1)
     printf("samples[1] = %d\n", samples[1]);
 
     p++;
